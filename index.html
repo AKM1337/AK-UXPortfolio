@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" class="scroll-smooth">
+<html lang="de" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,11 +12,10 @@
   <script>
     (function () {
       const savedMode = localStorage.getItem('theme-mode');
-      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      if (savedMode === 'dark' || (!savedMode && prefersDark)) {
-        document.documentElement.classList.add('dark');
-      } else {
+      if (savedMode === 'light') {
         document.documentElement.classList.remove('dark');
+      } else {
+        document.documentElement.classList.add('dark');
       }
     })();
 
@@ -48,28 +47,28 @@
        TACTILE ARCHITECTURAL (DIETER RAMS / BRAUN & ARCHITEKTUR-TYPOGRAFIE)
        ========================================================================== */
     :root {
-      --bg-canvas: #EFECE6;
-      --bg-paper: #F8F6F2;
-      --bg-surface: #E5E0D6;
+      --bg-canvas: #F4F1EA;
+      --bg-paper: #FAF8F4;
+      --bg-surface: #EAE5DC;
       --text-ink: #191918;
       --text-stone: #57544E;
       --text-muted: #78746C;
       --border-hairline: rgba(25, 25, 24, 0.16);
-      --accent-primary: #B85D3B;
-      --accent-soft: rgba(184, 93, 59, 0.10);
-      --accent-contrast: #F8F6F2;
-      --accent-border: rgba(184, 93, 59, 0.45);
+      --accent-primary: #C85A32;
+      --accent-soft: rgba(200, 90, 50, 0.10);
+      --accent-contrast: #FAF8F4;
+      --accent-border: rgba(200, 90, 50, 0.45);
       --card-shadow: 0 2px 0 rgba(25, 25, 24, 0.05);
       --card-shadow-hover: 0 6px 18px -8px rgba(25, 25, 24, 0.16);
       --card-specular: inset 0 1px 0 rgba(255, 255, 255, 0.65);
-      --svg-bg: #EAE6DE;
-      --svg-card: #F8F6F2;
-      --svg-subtle: #EFECE6;
+      --svg-bg: #EFECE5;
+      --svg-card: #FAF8F4;
+      --svg-subtle: #F4F1EA;
       --svg-stroke: #C9C3B8;
       --svg-muted: #8C877E;
-      --svg-accent: #B85D3B;
-      --svg-accent-fill: rgba(184, 93, 59, 0.12);
-      --svg-on-accent: #F8F6F2;
+      --svg-accent: #C85A32;
+      --svg-accent-fill: rgba(200, 90, 50, 0.12);
+      --svg-on-accent: #FAF8F4;
       --font-display: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-body: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'IBM Plex Mono', monospace;
@@ -83,10 +82,10 @@
       --text-stone: #A8A39A;
       --text-muted: #827E76;
       --border-hairline: rgba(237, 234, 228, 0.14);
-      --accent-primary: #D47957;
-      --accent-soft: rgba(212, 121, 87, 0.13);
+      --accent-primary: #E07A52;
+      --accent-soft: rgba(224, 122, 82, 0.13);
       --accent-contrast: #141413;
-      --accent-border: rgba(212, 121, 87, 0.45);
+      --accent-border: rgba(224, 122, 82, 0.45);
       --card-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
       --card-shadow-hover: 0 10px 24px -10px rgba(0, 0, 0, 0.65);
       --card-specular: inset 0 1px 0 rgba(255, 255, 255, 0.04);
@@ -95,8 +94,8 @@
       --svg-subtle: #262623;
       --svg-stroke: #3A3935;
       --svg-muted: #6E6B64;
-      --svg-accent: #D47957;
-      --svg-accent-fill: rgba(212, 121, 87, 0.14);
+      --svg-accent: #E07A52;
+      --svg-accent-fill: rgba(224, 122, 82, 0.14);
       --svg-on-accent: #141413;
     }
 
@@ -310,6 +309,10 @@
       </nav>
 
       <div class="flex items-center gap-2.5">
+        <a href="#kontakt" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-accent text-accent-contrast text-xs sm:text-sm font-medium hover:opacity-90 transition-opacity">
+          Kontakt aufnehmen
+        </a>
+
         <button id="theme-toggle" type="button" aria-label="Farbschema wechseln" title="Light / Dark Mode wechseln" class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-paper border border-hairline text-stone hover:text-ink hover:border-accent-border transition-colors">
           <!-- Sonne (im Dark Mode sichtbar) -->
           <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
@@ -321,10 +324,6 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
           </svg>
         </button>
-
-        <a href="#kontakt" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-accent text-accent-contrast text-xs sm:text-sm font-medium hover:opacity-90 transition-opacity">
-          Kontakt aufnehmen
-        </a>
 
         <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen" class="md:hidden p-2 rounded-lg text-ink hover:bg-surface">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
@@ -718,7 +717,9 @@
     <div id="drawer-panel" class="fixed inset-y-0 right-0 w-full max-w-2xl bg-paper border-l border-hairline shadow-2xl translate-x-full transition-transform duration-300 flex flex-col">
       <div class="px-6 sm:px-8 py-5 border-b border-hairline flex items-center justify-between gap-4 bg-canvas">
         <div class="flex items-center gap-3">
-          <span id="drawer-company" class="font-mono text-xs text-stone"></span>
+          <div class="inline-flex items-center px-2.5 py-1 rounded-md bg-accent-soft border border-accent-border font-mono text-xs text-accent font-medium">
+            <span id="drawer-role"></span>
+          </div>
         </div>
         <button id="drawer-close" type="button" aria-label="Projektansicht schließen" class="p-2 rounded-lg text-ink hover:bg-surface transition-colors">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
@@ -729,9 +730,7 @@
 
       <div class="flex-1 overflow-y-auto px-6 sm:px-8 py-8 space-y-7">
         <div>
-          <div class="inline-flex items-center px-2.5 py-1 rounded-md bg-accent-soft border border-accent-border font-mono text-xs text-accent font-medium mb-3">
-            <span id="drawer-role"></span>
-          </div>
+          <span id="drawer-company" class="font-mono text-xs uppercase tracking-wider text-stone block mb-2"></span>
           <h3 id="drawer-title" class="text-2xl sm:text-3xl font-bold text-ink tracking-tight leading-snug"></h3>
         </div>
 
@@ -1080,7 +1079,7 @@
       {
         title: 'Developer and Resource Management Platform',
         role: 'Lead UI/UX Designerin',
-        company: 'exxeta AG',
+        company: 'Software & Cloud',
         categories: ['platforms'],
         wireframe: wf.idp,
         summary: 'Konzeption und Weiterentwicklung einer Internal Developer Platform mit Self-Service-Funktionen für Cloud-Ressourcen, Lizenzen und Tool-Integrationen sowie Echtzeit-Dashboard und Alerts.',
@@ -1098,7 +1097,7 @@
       {
         title: 'Remote Cloud Testing',
         role: 'Senior UI/UX Designerin',
-        company: 'exxeta AG',
+        company: 'Automotive',
         categories: ['platforms', 'automotive'],
         wireframe: wf.cloud,
         summary: 'Weiterentwicklung der bestehenden Cloud Testing Plattform zu einem produktiven MVP für die fahrzeugindividuelle Inbetriebnahme und Fahrzeugdiagnose im Werk.',
@@ -1115,8 +1114,8 @@
       },
       {
         title: 'Connected Vehicle App',
-        role: 'Lead UX Designerin',
-        company: 'exxeta AG',
+        role: 'Lead UI/UX Designerin',
+        company: 'Automotive / E-Mobility',
         categories: ['automotive'],
         wireframe: wf.car,
         summary: 'Nutzerzentrierte Konzeption und Weiterentwicklung einer (E-)Mobility App für Ladevorgänge, Routenplanung und Fahrzeugvernetzung.',
@@ -1136,7 +1135,7 @@
       {
         title: 'Prototyping Lab',
         role: 'Projektleiterin, SM, UI/UX Designerin',
-        company: 'exxeta AG',
+        company: 'FinTech / Banking',
         categories: ['digital'],
         wireframe: wf.quiz,
         summary: 'Prototypische Entwicklung eines Serious Finanz-Games als level-basiertes Finanz-Quiz zur spielerischen Vermittlung von Finanzwissen für die GenZ.',
@@ -1155,7 +1154,7 @@
       {
         title: 'Digitales Inventarsystem zum ortsunabhängigen Drucken',
         role: 'UI/UX Designerin',
-        company: 'generic.de',
+        company: 'Industrie / Supply Chain',
         categories: ['platforms', 'digital'],
         wireframe: wf.print,
         summary: 'Entwicklung eines Systems zur sicheren Übertragung von geistigem Eigentum an globale Standorte mit Qualitätssicherungsprüfungen und kontrollierter Verteilung.',
@@ -1175,7 +1174,7 @@
       {
         title: 'Digitalisierungscheck',
         role: 'Lead UI/UX Designerin',
-        company: 'exxeta AG',
+        company: 'Bildung & Beratung',
         categories: ['digital'],
         wireframe: wf.report,
         summary: 'Webbasierte Anwendung im Bereich Bildungsbedarfsanalyse zur Auswertung der digitalen Fitness von Unternehmen mittels digitalem Fragebogen und Report.',
@@ -1192,7 +1191,7 @@
       {
         title: 'Digitales Onboarding mit einer iOS native App',
         role: 'Senior UI/UX Designerin',
-        company: 'exxeta AG',
+        company: 'Banking & Wealth Management',
         categories: ['digital'],
         wireframe: wf.bank,
         summary: 'Digitale Konzeption und Übertragung eines regulatorischen Kunden-Onboarding-Prozesses im Wealth Management in eine native iOS App.',
@@ -1212,11 +1211,11 @@
       {
         title: 'App für Telematic Trip Events',
         role: 'Lead UI/UX Designerin',
-        company: 'exxeta AG',
+        company: 'Automotive / Telematik',
         categories: ['automotive'],
         wireframe: wf.telematic,
         summary: 'Neuentwicklung einer gamifizierten native iOS App für Telematic Trip Events inklusive webbasiertem Admin Center zur Bewertung von Autofahrten.',
-        description: 'Neuentwicklung einer gamifizierten native iOS App auf Basis einer Multi-Microservice Architektur für Telematic Trip Events mit einem webbasiertem Admin Center zur Einzel- als auch Gesamtbewertung der Autofahrten innerhalb der Nutzungscommunity.',
+        description: 'Neuentwicklung einer gamifizierten native iOS App auf Basis einer Multi-Microservice Architektur für Telematic Trip Events mit einem webbasierten Admin Center zur Einzel- als auch Gesamtbewertung der Autofahrten innerhalb der Nutzungscommunity.',
         tasks: [
           'User Flow Diagramme & User Story Mapping',
           'Konzeption und Design eines Gamification Services mit Events zur Berechnung von Badges und Levels',
@@ -1228,8 +1227,8 @@
       },
       {
         title: 'Mobility Service App',
-        role: 'UI/UX Designerin',
-        company: 'exxeta AG',
+        role: 'Senior UI/UX Designerin',
+        company: 'Mobility',
         categories: ['automotive'],
         wireframe: wf.mobility,
         summary: 'Entwicklung einer nativen iOS und Android App zur Mobilitätserweiterung mit verschiedenen Mobility Services und gutscheinbasiertem Kontingent.',
@@ -1265,10 +1264,10 @@
           <div class="space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
               <span class="text-accent font-medium">${project.role}</span>
-              <span class="text-stone">${project.company}</span>
             </div>
             <div class="wireframe-frame rounded-xl bg-[var(--svg-bg)] border border-hairline p-3 overflow-hidden">${project.wireframe}</div>
             <div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-stone block mb-1.5">${project.company}</span>
               <h3 class="text-lg font-bold text-ink leading-snug group-hover:text-accent transition-colors">${project.title}</h3>
             </div>
             <p class="text-sm text-stone leading-relaxed">${project.summary}</p>
@@ -1278,214 +1277,237 @@
           </div>
         `;
 
-        card.addEventListener('click', () => openProjectDrawer(idx));
+        card.addEventListener('click', () => openDrawer(idx));
         card.addEventListener('keydown', (e) => {
           if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
-            openProjectDrawer(idx);
+            openDrawer(idx);
           }
         });
+
         grid.appendChild(card);
       });
     }
 
-    document.querySelectorAll('.filter-chip').forEach(chip => {
-      chip.addEventListener('click', () => {
-        const filter = chip.getAttribute('data-filter');
-        document.querySelectorAll('.filter-chip').forEach(c => {
-          const active = c === chip;
-          c.setAttribute('aria-pressed', active ? 'true' : 'false');
-          c.className = active
-            ? 'filter-chip px-3.5 py-2 rounded-lg text-xs font-semibold bg-accent text-accent-contrast transition-colors'
-            : 'filter-chip px-3.5 py-2 rounded-lg text-xs font-medium bg-paper border border-hairline text-stone hover:text-ink transition-colors';
-        });
-        renderProjects(filter);
-      });
-    });
-
-    const drawer = document.getElementById('project-drawer');
-    const drawerBackdrop = document.getElementById('drawer-backdrop');
-    const drawerPanel = document.getElementById('drawer-panel');
-    const drawerCloseBtn = document.getElementById('drawer-close');
-    let lastFocusedElement = null;
-
-    function populateDrawer(index) {
+    function openDrawer(index) {
       activeProjectIndex = index;
-      const p = filteredProjects[index];
-      if (!p) return;
+      updateDrawerContent();
 
-      document.getElementById('drawer-company').textContent = p.company;
-      document.getElementById('drawer-role').textContent = p.role;
-      document.getElementById('drawer-title').textContent = p.title;
-      document.getElementById('drawer-illustration').innerHTML = p.wireframe;
-      document.getElementById('drawer-description').textContent = p.description;
-      document.getElementById('drawer-counter').textContent = `${index + 1} / ${filteredProjects.length}`;
+      const drawer = document.getElementById('project-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+      const panel = document.getElementById('drawer-panel');
+
+      drawer.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+
+      requestAnimationFrame(() => {
+        backdrop.classList.remove('opacity-0');
+        panel.classList.remove('translate-x-full');
+      });
+
+      document.getElementById('drawer-close').focus();
+    }
+
+    function closeDrawer() {
+      const drawer = document.getElementById('project-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+      const panel = document.getElementById('drawer-panel');
+
+      backdrop.classList.add('opacity-0');
+      panel.classList.add('translate-x-full');
+      document.body.style.overflow = '';
+
+      setTimeout(() => {
+        drawer.classList.add('hidden');
+      }, 260);
+    }
+
+    function updateDrawerContent() {
+      const project = filteredProjects[activeProjectIndex];
+      if (!project) return;
+
+      document.getElementById('drawer-role').textContent = project.role;
+      document.getElementById('drawer-company').textContent = project.company;
+      document.getElementById('drawer-title').textContent = project.title;
+      document.getElementById('drawer-illustration').innerHTML = project.wireframe;
+      document.getElementById('drawer-description').textContent = project.description;
 
       const tasksWrapper = document.getElementById('drawer-tasks-wrapper');
       const tasksList = document.getElementById('drawer-tasks');
-      if (p.tasks && p.tasks.length > 0) {
+      tasksList.innerHTML = '';
+
+      if (project.tasks && project.tasks.length > 0) {
         tasksWrapper.classList.remove('hidden');
-        tasksList.innerHTML = p.tasks.map(t => `<li class="py-3 flex items-start gap-3 text-sm text-ink leading-relaxed"><span class="font-mono text-xs text-accent mt-0.5">•</span><span>${t}</span></li>`).join('');
+        project.tasks.forEach((task) => {
+          const li = document.createElement('li');
+          li.className = 'py-3 flex items-start gap-3 text-sm text-ink/90 leading-relaxed';
+          li.innerHTML = `
+            <span class="font-mono text-xs text-accent mt-0.5 select-none">—</span>
+            <span>${task}</span>
+          `;
+          tasksList.appendChild(li);
+        });
       } else {
         tasksWrapper.classList.add('hidden');
-        tasksList.innerHTML = '';
       }
+
+      document.getElementById('drawer-counter').textContent = `${activeProjectIndex + 1} / ${filteredProjects.length}`;
     }
 
-    function openProjectDrawer(index) {
-      lastFocusedElement = document.activeElement;
-      populateDrawer(index);
-      drawer.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-      requestAnimationFrame(() => {
-        drawerBackdrop.classList.remove('opacity-0');
-        drawerPanel.classList.remove('translate-x-full');
-        drawerCloseBtn.focus();
-      });
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
     }
 
-    function closeProjectDrawer() {
-      drawerBackdrop.classList.add('opacity-0');
-      drawerPanel.classList.add('translate-x-full');
-      document.body.style.overflow = '';
-      setTimeout(() => {
-        drawer.classList.add('hidden');
-        if (lastFocusedElement) lastFocusedElement.focus();
-      }, 250);
+    function copyContact(text, btn, label) {
+      const el = document.createElement('textarea');
+      el.value = text;
+      el.setAttribute('readonly', '');
+      el.style.position = 'absolute';
+      el.style.left = '-9999px';
+      document.body.appendChild(el);
+      el.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        // Fallback falls execCommand blockiert ist
+      }
+      document.body.removeChild(el);
+
+      if (btn) {
+        const orig = btn.textContent;
+        btn.textContent = 'Kopiert ✓';
+        setTimeout(() => {
+          btn.textContent = orig;
+        }, 1600);
+      }
+      showToast(label || 'Kopiert');
     }
 
-    drawerCloseBtn.addEventListener('click', closeProjectDrawer);
-    drawerBackdrop.addEventListener('click', closeProjectDrawer);
-    document.getElementById('drawer-prev').addEventListener('click', () => populateDrawer((activeProjectIndex - 1 + filteredProjects.length) % filteredProjects.length));
-    document.getElementById('drawer-next').addEventListener('click', () => populateDrawer((activeProjectIndex + 1) % filteredProjects.length));
-
-    document.addEventListener('keydown', (e) => {
-      if (drawer.classList.contains('hidden')) return;
-      if (e.key === 'Escape') closeProjectDrawer();
-      if (e.key === 'ArrowLeft') populateDrawer((activeProjectIndex - 1 + filteredProjects.length) % filteredProjects.length);
-      if (e.key === 'ArrowRight') populateDrawer((activeProjectIndex + 1) % filteredProjects.length);
-    });
-
-    // Mobile Menu
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileNav = document.getElementById('mobile-nav');
-    mobileMenuBtn.addEventListener('click', () => {
-      const expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-      mobileMenuBtn.setAttribute('aria-expanded', !expanded ? 'true' : 'false');
-      mobileNav.classList.toggle('hidden');
-    });
-    document.querySelectorAll('.mobile-nav-link').forEach(link => link.addEventListener('click', () => {
-      mobileNav.classList.add('hidden');
-      mobileMenuBtn.setAttribute('aria-expanded', 'false');
-    }));
-
-    // Light / Dark Mode Toggle
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    themeToggleBtn.addEventListener('click', () => {
-      const isDark = document.documentElement.classList.toggle('dark');
-      localStorage.setItem('theme-mode', isDark ? 'dark' : 'light');
-    });
-
-    // Interessen-Tooltips (Hover, Tap/Klick auf Mobile & Viewport-Randkorrektur)
-    const interestTags = document.querySelectorAll('.interest-tag');
-
-    function positionInterestTooltip(tag) {
+    function positionTooltip(tag) {
       const tooltip = tag.querySelector('.interest-tooltip');
       if (!tooltip) return;
       tooltip.style.setProperty('--shift-x', '0px');
       const rect = tooltip.getBoundingClientRect();
-      const margin = 12;
+      const pad = 12;
       let shift = 0;
-      if (rect.left < margin) {
-        shift = margin - rect.left;
-      } else if (rect.right > window.innerWidth - margin) {
-        shift = window.innerWidth - margin - rect.right;
+      if (rect.left < pad) {
+        shift = pad - rect.left;
+      } else if (rect.right > window.innerWidth - pad) {
+        shift = (window.innerWidth - pad) - rect.right;
       }
       tooltip.style.setProperty('--shift-x', `${shift}px`);
     }
 
-    function closeAllInterestTooltips(exceptTag = null) {
-      interestTags.forEach(t => {
-        if (t !== exceptTag) {
-          t.removeAttribute('data-open');
-        }
-      });
-    }
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initiale Projekte rendern
+      renderProjects('all');
 
-    interestTags.forEach(tag => {
-      tag.addEventListener('mouseenter', () => positionInterestTooltip(tag));
-      tag.addEventListener('focus', () => positionInterestTooltip(tag));
-      tag.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const isOpen = tag.getAttribute('data-open') === 'true';
-        closeAllInterestTooltips(tag);
-        if (isOpen) {
-          tag.removeAttribute('data-open');
-        } else {
-          positionInterestTooltip(tag);
-          tag.setAttribute('data-open', 'true');
+      // Filter-Buttons
+      document.querySelectorAll('.filter-chip').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach((b) => {
+            const isSelected = b === btn;
+            b.setAttribute('aria-pressed', String(isSelected));
+            if (isSelected) {
+              b.className = 'filter-chip px-3.5 py-2 rounded-lg text-xs font-semibold bg-accent text-accent-contrast transition-colors';
+            } else {
+              b.className = 'filter-chip px-3.5 py-2 rounded-lg text-xs font-medium bg-paper border border-hairline text-stone hover:text-ink transition-colors';
+            }
+          });
+          renderProjects(filter);
+        });
+      });
+
+      // Light / Dark Mode Toggle
+      const themeToggle = document.getElementById('theme-toggle');
+      themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme-mode', isDark ? 'dark' : 'light');
+      });
+
+      // Mobile Navigation
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Drawer Events
+      document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+      document.getElementById('drawer-backdrop').addEventListener('click', closeDrawer);
+      document.getElementById('drawer-prev').addEventListener('click', () => {
+        activeProjectIndex = (activeProjectIndex - 1 + filteredProjects.length) % filteredProjects.length;
+        updateDrawerContent();
+      });
+      document.getElementById('drawer-next').addEventListener('click', () => {
+        activeProjectIndex = (activeProjectIndex + 1) % filteredProjects.length;
+        updateDrawerContent();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        const drawer = document.getElementById('project-drawer');
+        if (drawer.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeDrawer();
+        if (e.key === 'ArrowLeft') {
+          activeProjectIndex = (activeProjectIndex - 1 + filteredProjects.length) % filteredProjects.length;
+          updateDrawerContent();
+        }
+        if (e.key === 'ArrowRight') {
+          activeProjectIndex = (activeProjectIndex + 1) % filteredProjects.length;
+          updateDrawerContent();
         }
       });
+
+      // Interessen-Tooltips (Desktop-Hover & Mobile-Tap)
+      const interestTags = document.querySelectorAll('.interest-tag');
+      interestTags.forEach((tag) => {
+        tag.addEventListener('mouseenter', () => positionTooltip(tag));
+        tag.addEventListener('focus', () => positionTooltip(tag));
+        tag.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const wasOpen = tag.getAttribute('data-open') === 'true';
+          interestTags.forEach((t) => t.removeAttribute('data-open'));
+          if (!wasOpen) {
+            positionTooltip(tag);
+            tag.setAttribute('data-open', 'true');
+          }
+        });
+      });
+
+      document.addEventListener('click', () => {
+        interestTags.forEach((t) => t.removeAttribute('data-open'));
+      });
+
+      // Aktive Navigation beim Scrollen hervorheben
+      const sections = ['kompetenzen', 'projekte', 'werdegang', 'kontakt'].map((id) => document.getElementById(id)).filter(Boolean);
+      const navLinks = document.querySelectorAll('.nav-link');
+      window.addEventListener('scroll', () => {
+        const scrollPos = window.scrollY + 140;
+        let currentId = '';
+        sections.forEach((sec) => {
+          if (scrollPos >= sec.offsetTop) {
+            currentId = sec.id;
+          }
+        });
+        navLinks.forEach((link) => {
+          link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+        });
+      }, { passive: true });
     });
-
-    document.addEventListener('click', (e) => {
-      if (!e.target.closest('.interest-tag')) {
-        closeAllInterestTooltips();
-      }
-    });
-
-    window.addEventListener('resize', () => {
-      interestTags.forEach(tag => {
-        if (tag.getAttribute('data-open') === 'true') {
-          positionInterestTooltip(tag);
-        }
-      });
-    });
-
-    // Scroll Spy
-    const sections = document.querySelectorAll('section[id], footer[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${id}`));
-        }
-      });
-    }, { rootMargin: '-25% 0px -60% 0px' });
-    sections.forEach(sec => observer.observe(sec));
-
-    // Copy to Clipboard
-    let toastTimeout;
-    function copyContact(text, buttonEl, toastMessage) {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      try {
-        document.execCommand('copy');
-        if (buttonEl) {
-          const orig = buttonEl.textContent;
-          buttonEl.textContent = 'Kopiert ✓';
-          buttonEl.classList.add('text-accent', 'border-accent-border');
-          setTimeout(() => {
-            buttonEl.textContent = orig;
-            buttonEl.classList.remove('text-accent', 'border-accent-border');
-          }, 1800);
-        }
-        const toast = document.getElementById('toast');
-        document.getElementById('toast-message').textContent = toastMessage;
-        toast.classList.remove('opacity-0', 'translate-y-2');
-        clearTimeout(toastTimeout);
-        toastTimeout = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-2'), 2200);
-      } finally {
-        document.body.removeChild(textarea);
-      }
-    }
-
-    renderProjects('all');
   </script>
 </body>
 </html>
