@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ann-Katrin Müller — Senior UI/UX Designerin</title>
+  <meta name="description" content="UX/UI Design Portfolio und Lebenslauf von Ann-Katrin Müller." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    (function () {
+      const savedMode = localStorage.getItem('theme-mode');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedMode === 'dark' || (!savedMode && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            canvas: 'var(--bg-canvas)',
+            paper: 'var(--bg-paper)',
+            surface: 'var(--bg-surface)',
+            ink: 'var(--text-ink)',
+            stone: 'var(--text-stone)',
+            muted: 'var(--text-muted)',
+            hairline: 'var(--border-hairline)',
+            accent: {
+              DEFAULT: 'var(--accent-primary)',
+              soft: 'var(--accent-soft)',
+              contrast: 'var(--accent-contrast)',
+              border: 'var(--accent-border)'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* ==========================================================================
+       TACTILE ARCHITECTURAL (DIETER RAMS / BRAUN & ARCHITEKTUR-TYPOGRAFIE)
+       ========================================================================== */
+    :root {
+      --bg-canvas: #EFECE6;
+      --bg-paper: #F8F6F2;
+      --bg-surface: #E5E0D6;
+      --text-ink: #191918;
+      --text-stone: #57544E;
+      --text-muted: #78746C;
+      --border-hairline: rgba(25, 25, 24, 0.16);
+      --accent-primary: #B85D3B;
+      --accent-soft: rgba(184, 93, 59, 0.10);
+      --accent-contrast: #F8F6F2;
+      --accent-border: rgba(184, 93, 59, 0.45);
+      --card-shadow: 0 2px 0 rgba(25, 25, 24, 0.05);
+      --card-shadow-hover: 0 6px 18px -8px rgba(25, 25, 24, 0.16);
+      --card-specular: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      --svg-bg: #EAE6DE;
+      --svg-card: #F8F6F2;
+      --svg-subtle: #EFECE6;
+      --svg-stroke: #C9C3B8;
+      --svg-muted: #8C877E;
+      --svg-accent: #B85D3B;
+      --svg-accent-fill: rgba(184, 93, 59, 0.12);
+      --svg-on-accent: #F8F6F2;
+      --font-display: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+
+    html.dark {
+      --bg-canvas: #141413;
+      --bg-paper: #1C1C1A;
+      --bg-surface: #252522;
+      --text-ink: #EDEAE4;
+      --text-stone: #A8A39A;
+      --text-muted: #827E76;
+      --border-hairline: rgba(237, 234, 228, 0.14);
+      --accent-primary: #D47957;
+      --accent-soft: rgba(212, 121, 87, 0.13);
+      --accent-contrast: #141413;
+      --accent-border: rgba(212, 121, 87, 0.45);
+      --card-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+      --card-shadow-hover: 0 10px 24px -10px rgba(0, 0, 0, 0.65);
+      --card-specular: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      --svg-bg: #171715;
+      --svg-card: #1F1F1D;
+      --svg-subtle: #262623;
+      --svg-stroke: #3A3935;
+      --svg-muted: #6E6B64;
+      --svg-accent: #D47957;
+      --svg-accent-fill: rgba(212, 121, 87, 0.14);
+      --svg-on-accent: #141413;
+    }
+
+    /* ==========================================================================
+       BASIS-TYPOGRAFIE & ARCHITECTURAL DETAILS
+       ========================================================================== */
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--text-ink);
+      background-image:
+        radial-gradient(rgba(25, 25, 24, 0.085) 0.75px, transparent 0.75px),
+        linear-gradient(to bottom, transparent, rgba(25, 25, 24, 0.015));
+      background-size: 14px 14px, 100% 100%;
+      letter-spacing: -0.004em;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    html.dark body {
+      background-image:
+        radial-gradient(rgba(237, 234, 228, 0.068) 0.75px, transparent 0.75px),
+        linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.12));
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: var(--font-display);
+      letter-spacing: -0.022em;
+    }
+
+    .font-mono {
+      font-family: var(--font-mono);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-primary);
+      outline-offset: 2px;
+    }
+
+    .nav-link.active {
+      color: var(--text-ink);
+      font-weight: 600;
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      right: 0;
+      height: 1.5px;
+      background-color: var(--accent-primary);
+    }
+
+    .bento-card {
+      border-radius: 6px;
+      border-width: 1.5px;
+      border-color: var(--border-hairline);
+      box-shadow: var(--card-specular), var(--card-shadow);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .bento-card-interactive:hover {
+      border-color: var(--accent-primary);
+      box-shadow: var(--card-specular), var(--card-shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .focus-bar {
+      border-radius: 6px;
+      border-width: 1.5px;
+      border-color: var(--border-hairline);
+      box-shadow: var(--card-specular), var(--card-shadow);
+    }
+
+    .focus-item {
+      position: relative;
+      padding-left: 0.85rem;
+      border-left: 1px solid var(--border-hairline);
+    }
+
+    .focus-badge {
+      color: var(--accent-primary);
+      font-weight: 500;
+    }
+
+    .timeline-station {
+      border-left: 2px solid var(--border-hairline);
+      padding-left: 1rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .timeline-station:hover {
+      border-left-color: var(--accent-primary);
+    }
+
+    .timeline-track {
+      position: relative;
+      padding-left: 1.75rem;
+    }
+
+    .timeline-track::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 6px;
+      width: 1px;
+      background-color: var(--border-hairline);
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: calc(-1.75rem + 6px);
+      transform: translateX(-50%);
+      border-radius: 9999px;
+    }
+
+    @media (min-width: 640px) {
+      .timeline-track {
+        padding-left: 2.5rem;
+      }
+
+      .timeline-track::before {
+        left: 8px;
+      }
+
+      .timeline-dot {
+        left: calc(-2.5rem + 8px);
+      }
+    }
+
+    .wireframe-frame {
+      border-radius: 4px;
+      border-width: 1.5px;
+    }
+
+    .static-tag {
+      border-radius: 4px;
+      border-width: 1.5px;
+    }
+
+    .interest-tag {
+      position: relative;
+      border-radius: 4px;
+      border-width: 1.5px;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .interest-tag:hover,
+    .interest-tag[data-open="true"] {
+      border-color: var(--accent-primary);
+    }
+
+    .interest-tooltip {
+      position: absolute;
+      bottom: calc(100% + 9px);
+      left: 50%;
+      transform: translateX(calc(-50% + var(--shift-x, 0px))) translateY(4px);
+      background-color: var(--text-ink);
+      color: var(--bg-canvas);
+      border: 1.5px solid var(--border-hairline);
+      border-radius: 4px;
+      padding: 0.45rem 0.7rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      line-height: 1.35;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 30;
+      box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+
+    .interest-tooltip::after {
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: calc(50% - var(--shift-x, 0px));
+      transform: translateX(-50%);
+      border-width: 5px;
+      border-style: solid;
+      border-color: var(--text-ink) transparent transparent transparent;
+    }
+
+    .interest-tag:hover .interest-tooltip,
+    .interest-tag:focus-visible .interest-tooltip,
+    .interest-tag[data-open="true"] .interest-tooltip {
+      opacity: 1;
+      transform: translateX(calc(-50% + var(--shift-x, 0px))) translateY(0);
+    }
+  </style>
+</head>
+<body class="selection:bg-accent selection:text-accent-contrast">
+
+  <!-- 1. STICKY TOP-NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-canvas/95 backdrop-blur-md border-b border-hairline transition-colors">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#profil" class="flex items-center group min-w-0">
+        <span class="font-display text-sm sm:text-[15px] font-bold tracking-tight text-ink group-hover:text-accent transition-colors truncate">
+          Ann-Katrin Müller
+        </span>
+      </a>
+
+      <nav aria-label="Hauptnavigation" class="hidden md:flex items-center gap-7">
+        <a href="#kompetenzen" class="nav-link relative py-1 text-sm text-stone hover:text-ink transition-colors">Kompetenzen</a>
+        <a href="#projekte" class="nav-link relative py-1 text-sm text-stone hover:text-ink transition-colors">Projekte</a>
+        <a href="#werdegang" class="nav-link relative py-1 text-sm text-stone hover:text-ink transition-colors">Werdegang</a>
+        <a href="#kontakt" class="nav-link relative py-1 text-sm text-stone hover:text-ink transition-colors">Kontakt</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" type="button" aria-label="Farbschema wechseln" title="Light / Dark Mode wechseln" class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-paper border border-hairline text-stone hover:text-ink hover:border-accent-border transition-colors">
+          <!-- Sonne (im Dark Mode sichtbar) -->
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+          <!-- Mond (im Light Mode sichtbar) -->
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+        </button>
+
+        <a href="#kontakt" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-accent text-accent-contrast text-xs sm:text-sm font-medium hover:opacity-90 transition-opacity">
+          Kontakt aufnehmen
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen" class="md:hidden p-2 rounded-lg text-ink hover:bg-surface">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden md:hidden border-t border-hairline bg-paper px-5 py-3 space-y-1">
+      <a href="#kompetenzen" class="mobile-nav-link block py-2 text-sm font-medium text-ink">Kompetenzen</a>
+      <a href="#projekte" class="mobile-nav-link block py-2 text-sm font-medium text-ink">Projekte</a>
+      <a href="#werdegang" class="mobile-nav-link block py-2 text-sm font-medium text-ink">Werdegang</a>
+      <a href="#kontakt" class="mobile-nav-link block py-2 text-sm font-medium text-accent">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO-SEKTION -->
+    <section id="profil" class="border-b border-hairline scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
+        <div class="max-w-3xl space-y-5">
+          <div class="font-mono text-xs uppercase tracking-widest text-stone">
+            Senior UI/UX Design Portfolio &amp; Lebenslauf
+          </div>
+          <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-ink leading-[1.08]">
+            Ann-Katrin Müller
+          </h1>
+          <p class="text-base sm:text-[17px] text-stone leading-relaxed pt-1">
+            Senior UX/UI Designerin mit über 10 Jahren Erfahrung in komplexen Web- und Mobile-Anwendungen, skalierbaren Design Systemen und KI-gestütztem Usability Engineering. Mein Fokus liegt auf intuitiven mobilen Nutzererlebnissen, durchdachten User Journeys und interaktivem Prototyping – mit dem Menschen als entscheidender gestalterischer Instanz an der Schnittstelle zwischen Design, Fachbereich und Entwicklung.
+          </p>
+        </div>
+
+        <!-- 4-Spalten-Fokusleiste über die volle Breite -->
+        <div class="focus-bar w-full border border-hairline bg-paper p-6 sm:p-8 mt-10">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-hairline pb-4 mb-6">
+            <span class="font-mono text-xs uppercase tracking-widest text-accent font-medium">
+              Fokus &amp; Arbeitsweise
+            </span>
+            <span class="font-mono text-[11px] text-stone">
+              Kernkompetenzen
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6">
+            <div class="focus-item">
+              <div class="font-mono text-[11px] uppercase tracking-wider text-stone">
+                <span class="focus-badge">01</span> · Fokus
+              </div>
+              <div class="font-display text-sm font-semibold text-ink mt-2">Mobile UX &amp; UI Design</div>
+            </div>
+            <div class="focus-item lg:border-l lg:border-hairline lg:pl-6">
+              <div class="font-mono text-[11px] uppercase tracking-wider text-stone">
+                <span class="focus-badge">02</span> · Schwerpunkt
+              </div>
+              <div class="font-display text-sm font-semibold text-ink mt-2">User Journeys &amp; interaktives Prototyping</div>
+            </div>
+            <div class="focus-item lg:border-l lg:border-hairline lg:pl-6">
+              <div class="font-mono text-[11px] uppercase tracking-wider text-stone">
+                <span class="focus-badge">03</span> · Methodik
+              </div>
+              <div class="font-display text-sm font-semibold text-ink mt-2">KI-gestütztes Usability Engineering</div>
+            </div>
+            <div class="focus-item lg:border-l lg:border-hairline lg:pl-6">
+              <div class="font-mono text-[11px] uppercase tracking-wider text-stone">
+                <span class="focus-badge">04</span> · Prinzip
+              </div>
+              <div class="font-display text-sm font-semibold text-ink mt-2">Human in the Loop</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 01 · KOMPETENZEN & TOOLSTACK (#kompetenzen) -->
+    <section id="kompetenzen" class="border-b border-hairline scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+        <div class="mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-accent block mb-2">01 · METHODEN &amp; WERKZEUGE</span>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Kompetenzen &amp; Toolstack</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Gruppe 1: UX/UI Design -->
+          <article class="bento-card bg-paper border border-hairline p-6 sm:p-7">
+            <span class="font-mono text-xs text-stone block mb-2">01 · KONZEPTION &amp; INTERFACE</span>
+            <h3 class="text-base font-bold text-ink mb-4">UX/UI Design</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Mobile UX &amp; UI Design</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Web Applications</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">User Journeys &amp; User Flows</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Interaktives Prototyping</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Wireframing</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Informationsarchitektur</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Gamification</span>
+            </div>
+          </article>
+
+          <!-- Gruppe 2: Design Systeme & Research -->
+          <article class="bento-card bg-paper border border-hairline p-6 sm:p-7">
+            <span class="font-mono text-xs text-stone block mb-2">02 · SYSTEMATIK &amp; VALIDIERUNG</span>
+            <h3 class="text-base font-bold text-ink mb-4">Design Systeme &amp; Research</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Multi-Device Design Systeme</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Accessibility (WCAG)</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">User Interviews (qualitativ)</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Usability Testing</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">KI-gestütztes Usability Engineering</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Design Thinking Workshops</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Design-to-Dev Handoff</span>
+            </div>
+          </article>
+
+          <!-- Gruppe 3: Tools -->
+          <article class="bento-card bg-paper border border-hairline p-6 sm:p-7">
+            <span class="font-mono text-xs text-stone block mb-2">03 · SOFTWARE &amp; AI-WORKFLOW</span>
+            <h3 class="text-base font-bold text-ink mb-4">Tools</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Figma</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Figma MCP</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Figma Agents</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Storybook</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Jira</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Confluence</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">Miro</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">VS Code</span>
+              <span class="static-tag px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-ink">HTML/CSS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 02 · AUSGEWÄHLTE PROJEKTE (#projekte) -->
+    <section id="projekte" class="border-b border-hairline scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-widest text-accent block mb-2">02 · PROJEKTAUSZUG</span>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Ausgewählte Projekte</h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Projekte filtern">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-chip px-3.5 py-2 rounded-lg text-xs font-semibold bg-accent text-accent-contrast transition-colors">
+              Alle (9)
+            </button>
+            <button type="button" data-filter="automotive" aria-pressed="false" class="filter-chip px-3.5 py-2 rounded-lg text-xs font-medium bg-paper border border-hairline text-stone hover:text-ink transition-colors">
+              Mobile &amp; Automotive
+            </button>
+            <button type="button" data-filter="platforms" aria-pressed="false" class="filter-chip px-3.5 py-2 rounded-lg text-xs font-medium bg-paper border border-hairline text-stone hover:text-ink transition-colors">
+              Plattformen &amp; Design Systeme
+            </button>
+            <button type="button" data-filter="digital" aria-pressed="false" class="filter-chip px-3.5 py-2 rounded-lg text-xs font-medium bg-paper border border-hairline text-stone hover:text-ink transition-colors">
+              Digitalisierung &amp; FinTech
+            </button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 5. 03 · KARRIERE-TIMELINE (#werdegang) -->
+    <section id="werdegang" class="border-b border-hairline scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+        <div class="mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-accent block mb-2">03 · KARRIERE-TIMELINE</span>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Berufserfahrung</h2>
+        </div>
+
+        <div class="timeline-track space-y-9">
+          <!-- Station 1 -->
+          <article class="timeline-station relative">
+            <span class="timeline-dot top-1.5 w-2.5 h-2.5 bg-accent ring-4 ring-canvas" aria-hidden="true"></span>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-1">
+              <span class="px-2.5 py-0.5 rounded-md bg-accent-soft border border-accent-border font-mono text-xs text-accent font-medium">
+                Feb. 2023 – heute
+              </span>
+              <span class="font-mono text-xs text-stone">exxeta AG</span>
+            </div>
+            <h3 class="text-lg font-bold text-ink">Lead UI &amp; UX Designerin</h3>
+          </article>
+
+          <!-- Station 2 -->
+          <article class="timeline-station relative">
+            <span class="timeline-dot top-1.5 w-2.5 h-2.5 bg-paper border-2 border-stone ring-4 ring-canvas" aria-hidden="true"></span>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-1">
+              <span class="px-2.5 py-0.5 rounded-md bg-paper border border-hairline font-mono text-xs text-stone">
+                Jul. 2022 – Dez. 2022
+              </span>
+              <span class="font-mono text-xs text-stone">generic.de</span>
+            </div>
+            <h3 class="text-lg font-bold text-ink">Senior UI &amp; UX Designerin</h3>
+          </article>
+
+          <!-- Station 3 -->
+          <article class="timeline-station relative">
+            <span class="timeline-dot top-1.5 w-2.5 h-2.5 bg-paper border-2 border-stone ring-4 ring-canvas" aria-hidden="true"></span>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-1">
+              <span class="px-2.5 py-0.5 rounded-md bg-paper border border-hairline font-mono text-xs text-stone">
+                Nov. 2015 – Jun. 2022
+              </span>
+              <span class="font-mono text-xs text-stone">exxeta AG</span>
+            </div>
+            <h3 class="text-lg font-bold text-ink">Lead UI &amp; UX Designerin</h3>
+          </article>
+
+          <!-- Frühere Stationen (2006 – 2014) -->
+          <div class="relative pt-1">
+            <span class="timeline-dot top-4 w-1.5 h-1.5 bg-stone/60 ring-4 ring-canvas" aria-hidden="true"></span>
+            <details class="group">
+              <summary class="list-none inline-flex items-center gap-2.5 px-4 py-2 rounded-lg bg-paper border border-hairline text-xs font-mono text-ink hover:border-accent-border transition-colors cursor-pointer select-none">
+                <svg class="w-3.5 h-3.5 transition-transform duration-200 group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+                <span>Frühere Stationen anzeigen (2006 – 2014)</span>
+              </summary>
+
+              <div class="mt-7 space-y-6">
+                <article class="timeline-station relative">
+                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-0.5">
+                    <span class="font-mono text-xs text-stone">Mär. 2014 – Sept. 2014</span>
+                    <span class="text-hairline">·</span>
+                    <span class="font-mono text-xs text-ink font-medium">Hochschule Furtwangen</span>
+                  </div>
+                  <h4 class="text-sm sm:text-base font-bold text-ink">Studentische Hilfskraft – Social Media</h4>
+                </article>
+
+                <article class="timeline-station relative">
+                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-0.5">
+                    <span class="font-mono text-xs text-stone">Apr. 2011 – Sept. 2011</span>
+                    <span class="text-hairline">·</span>
+                    <span class="font-mono text-xs text-ink font-medium">Documentary Campus e. V.</span>
+                  </div>
+                  <h4 class="text-sm sm:text-base font-bold text-ink">Projektmanagement &amp; Content Creation</h4>
+                </article>
+
+                <article class="timeline-station relative">
+                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-0.5">
+                    <span class="font-mono text-xs text-stone">Mai 2009 – Sept. 2009</span>
+                    <span class="text-hairline">·</span>
+                    <span class="font-mono text-xs text-ink font-medium">Penny - REWE Group</span>
+                  </div>
+                  <h4 class="text-sm sm:text-base font-bold text-ink">Fachkraft</h4>
+                </article>
+
+                <article class="timeline-station relative">
+                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-0.5">
+                    <span class="font-mono text-xs text-stone">Apr. 2008 – Dez. 2008</span>
+                    <span class="text-hairline">·</span>
+                    <span class="font-mono text-xs text-ink font-medium">Rumble Media GmbH - Fettspielen.de</span>
+                  </div>
+                  <h4 class="text-sm sm:text-base font-bold text-ink">Online Marketing &amp; Produkt Management</h4>
+                </article>
+
+                <article class="timeline-station relative">
+                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1 mb-0.5">
+                    <span class="font-mono text-xs text-stone">Jun. 2006 – Sept. 2006</span>
+                    <span class="text-hairline">·</span>
+                    <span class="font-mono text-xs text-ink font-medium">Fraunhofer ICT, Karlsruhe</span>
+                  </div>
+                  <h4 class="text-sm sm:text-base font-bold text-ink">Sachbearbeitung &amp; Verwaltung</h4>
+                </article>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 04 · AKADEMISCHER WERDEGANG (#ausbildung) -->
+    <section id="ausbildung" class="border-b border-hairline bg-surface/40 scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+        <div class="mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-accent block mb-2">04 · AKADEMISCHER WERDEGANG</span>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Ausbildung &amp; Zertifizierung</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bento-card bg-paper border border-hairline p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-accent block mb-3">03/2024</span>
+              <h3 class="text-lg font-bold text-ink leading-snug">CPUX-F Zertifizierung</h3>
+              <p class="text-sm text-stone mt-2 leading-relaxed">
+                Certified Professional for Usability and User Experience – Foundation
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card bg-paper border border-hairline p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-accent block mb-3">10/2013 – 08/2015</span>
+              <h3 class="text-lg font-bold text-ink leading-snug">M.A. Design Interaktiver Medien</h3>
+              <p class="text-sm text-stone mt-2 leading-relaxed">
+                Hochschule Furtwangen
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card bg-paper border border-hairline p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-accent block mb-3">03/2010 – 08/2013</span>
+              <h3 class="text-lg font-bold text-ink leading-snug">B.Sc. Online Medien</h3>
+              <p class="text-sm text-stone mt-2 leading-relaxed">
+                Hochschule Furtwangen
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 05 · PERSÖNLICHES & INTERESSEN -->
+    <section aria-labelledby="interessen-heading" class="border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+        <div class="mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-accent block mb-2">05 · PERSÖNLICHES &amp; INTERESSEN</span>
+          <h2 id="interessen-heading" class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Interessen</h2>
+        </div>
+
+        <div id="interests-list" class="flex flex-wrap gap-2.5">
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Wandern</span>
+            <span role="tooltip" class="interest-tooltip">Mount Zeus war bisher der Endgegner</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Badminton</span>
+            <span role="tooltip" class="interest-tooltip">Am liebsten im Doppel</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Tischkicker</span>
+            <span role="tooltip" class="interest-tooltip">Meistens in der Abwehr</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Gaming</span>
+            <span role="tooltip" class="interest-tooltip">Witcher 3, Mass Effect 1-3, Baldurs Gate 3 ...</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Geek Stuff</span>
+            <span role="tooltip" class="interest-tooltip">Figuren sammeln</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Popkultur</span>
+            <span role="tooltip" class="interest-tooltip">Serien, Filme &amp; jede Menge Zitate</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Kochen</span>
+            <span role="tooltip" class="interest-tooltip">Hauptsächlich asiatisch</span>
+          </button>
+          <button type="button" class="interest-tag px-3 py-1.5 rounded-md bg-paper border border-hairline font-mono text-xs text-ink cursor-pointer">
+            <span>Gartenarbeit</span>
+            <span role="tooltip" class="interest-tooltip">Pflanzenpflege und Beete anlegen</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 06 · KONTAKT (#kontakt) -->
+    <footer id="kontakt" class="bg-paper scroll-mt-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-16">
+        <div class="pb-12 border-b border-hairline">
+          <span class="font-mono text-xs uppercase tracking-widest text-accent block mb-2">06 · KONTAKT</span>
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <h2 class="text-2xl font-bold tracking-tight text-ink">Ann-Katrin Müller</h2>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-10">
+              <div class="flex items-center gap-3">
+                <a href="mailto:mueller.annkatrin@gmail.com" class="text-sm sm:text-base font-semibold text-ink hover:text-accent transition-colors">
+                  mueller.annkatrin@gmail.com
+                </a>
+                <button type="button" onclick="copyContact('mueller.annkatrin@gmail.com', this, 'E-Mail-Adresse kopiert')" class="px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-stone hover:text-ink hover:border-accent-border transition-colors">
+                  Kopieren
+                </button>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <a href="tel:+4917684123646" class="text-sm sm:text-base font-semibold text-ink hover:text-accent transition-colors">
+                  0176 84123646
+                </a>
+                <button type="button" onclick="copyContact('0176 84123646', this, 'Telefonnummer kopiert')" class="px-2.5 py-1 rounded-md bg-canvas border border-hairline font-mono text-xs text-stone hover:text-ink hover:border-accent-border transition-colors">
+                  Kopieren
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex items-center justify-between text-xs text-stone">
+          <span>Ann-Katrin Müller · Senior UI/UX Designerin</span>
+          <a href="#profil" class="font-mono hover:text-ink transition-colors">Nach oben ↑</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- SLIDE-OVER DRAWER FÜR PROJEKTDETAILS -->
+  <div id="project-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div id="drawer-backdrop" class="fixed inset-0 bg-ink/40 backdrop-blur-[2px] opacity-0 transition-opacity duration-200"></div>
+
+    <div id="drawer-panel" class="fixed inset-y-0 right-0 w-full max-w-2xl bg-paper border-l border-hairline shadow-2xl translate-x-full transition-transform duration-300 flex flex-col">
+      <div class="px-6 sm:px-8 py-5 border-b border-hairline flex items-center justify-between gap-4 bg-canvas">
+        <div class="flex items-center gap-3">
+          <span id="drawer-company" class="font-mono text-xs text-stone"></span>
+        </div>
+        <button id="drawer-close" type="button" aria-label="Projektansicht schließen" class="p-2 rounded-lg text-ink hover:bg-surface transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-6 sm:px-8 py-8 space-y-7">
+        <div>
+          <div class="inline-flex items-center px-2.5 py-1 rounded-md bg-accent-soft border border-accent-border font-mono text-xs text-accent font-medium mb-3">
+            <span id="drawer-role"></span>
+          </div>
+          <h3 id="drawer-title" class="text-2xl sm:text-3xl font-bold text-ink tracking-tight leading-snug"></h3>
+        </div>
+
+        <div id="drawer-illustration" class="wireframe-frame rounded-xl bg-[var(--svg-bg)] border border-hairline p-5 overflow-hidden"></div>
+
+        <div class="space-y-2.5">
+          <h4 class="font-mono text-xs uppercase tracking-wider text-stone">Projektbeschreibung</h4>
+          <p id="drawer-description" class="text-sm sm:text-base text-ink/90 leading-relaxed"></p>
+        </div>
+
+        <div id="drawer-tasks-wrapper" class="space-y-3 pt-4 border-t border-hairline">
+          <h4 class="font-mono text-xs uppercase tracking-wider text-stone">Aufgaben</h4>
+          <ul id="drawer-tasks" class="divide-y divide-hairline"></ul>
+        </div>
+      </div>
+
+      <div class="px-6 sm:px-8 py-4 border-t border-hairline bg-canvas flex items-center justify-between gap-4">
+        <button id="drawer-prev" type="button" class="text-xs font-mono text-ink hover:text-accent transition-colors py-1">
+          ← Vorheriges Projekt
+        </button>
+        <span id="drawer-counter" class="font-mono text-xs text-stone"></span>
+        <button id="drawer-next" type="button" class="text-xs font-mono text-ink hover:text-accent transition-colors py-1">
+          Nächstes Projekt →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200">
+    <div class="px-4 py-2.5 rounded-lg bg-ink text-canvas text-xs font-mono flex items-center gap-2 shadow-lg">
+      <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+      <span id="toast-message">Kopiert</span>
+    </div>
+  </div>
+
+  <script>
+    const wf = {
+      idp: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="8" y="8" width="344" height="100" rx="6" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <line x1="78" y1="8" x2="78" y2="108" stroke="var(--svg-stroke)"/>
+        <rect x="18" y="18" width="36" height="6" rx="2" fill="var(--svg-accent)"/>
+        <line x1="18" y1="34" x2="62" y2="34" stroke="var(--svg-muted)" stroke-width="1.5"/>
+        <line x1="18" y1="45" x2="54" y2="45" stroke="var(--svg-muted)" stroke-width="1.5"/>
+        <line x1="18" y1="56" x2="58" y2="56" stroke="var(--svg-muted)" stroke-width="1.5"/>
+        <rect x="18" y="86" width="46" height="12" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.4"/>
+
+        <rect x="90" y="16" width="250" height="16" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <circle cx="100" cy="24" r="3" fill="var(--svg-accent)"/>
+        <line x1="108" y1="24" x2="196" y2="24" stroke="var(--svg-accent)" stroke-width="1.2"/>
+        <rect x="296" y="20" width="36" height="8" rx="2" stroke="var(--svg-accent)" stroke-opacity="0.7"/>
+
+        <rect x="90" y="40" width="78" height="32" rx="4" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <text x="97" y="52" fill="var(--svg-accent)" font-family="monospace" font-size="7" font-weight="600">SELF-SERVICE</text>
+        <line x1="97" y1="62" x2="142" y2="62" stroke="var(--svg-muted)"/>
+
+        <rect x="176" y="40" width="78" height="32" rx="4" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <text x="183" y="52" fill="var(--text-stone)" font-family="monospace" font-size="7">LICENSES</text>
+        <line x1="183" y1="62" x2="228" y2="62" stroke="var(--svg-muted)"/>
+        <rect x="234" y="47" width="12" height="8" rx="4" fill="var(--svg-accent)"/>
+
+        <rect x="262" y="40" width="78" height="60" rx="4" fill="var(--svg-card)" stroke="var(--svg-accent)" stroke-opacity="0.45"/>
+        <text x="270" y="52" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">OWNERSHIP</text>
+        <circle cx="277" cy="66" r="6" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <line x1="288" y1="64" x2="328" y2="64" stroke="var(--svg-muted)"/>
+        <line x1="288" y1="69" x2="318" y2="69" stroke="var(--svg-stroke)"/>
+        <circle cx="277" cy="85" r="6" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <line x1="288" y1="83" x2="324" y2="83" stroke="var(--svg-muted)"/>
+        <line x1="288" y1="88" x2="312" y2="88" stroke="var(--svg-stroke)"/>
+
+        <rect x="90" y="78" width="164" height="22" rx="4" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <polyline points="98,94 124,86 154,90 184,82 214,87 244,81" stroke="var(--svg-accent)" stroke-width="1.3" fill="none"/>
+      </svg>`,
+
+      cloud: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="8" y="12" width="126" height="88" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <line x1="8" y1="24" x2="134" y2="24" stroke="var(--svg-stroke)"/>
+        <circle cx="16" cy="18" r="2" fill="var(--svg-accent)"/>
+        <circle cx="23" cy="18" r="2" fill="var(--svg-muted)"/>
+        <rect x="16" y="32" width="50" height="24" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <polyline points="22,49 32,40 42,45 58,36" stroke="var(--svg-accent)" stroke-width="1.2"/>
+        <rect x="74" y="32" width="52" height="24" rx="3" stroke="var(--svg-stroke)"/>
+        <line x1="80" y1="40" x2="114" y2="40" stroke="var(--svg-muted)"/>
+        <line x1="80" y1="48" x2="104" y2="48" stroke="var(--svg-accent)"/>
+        <rect x="16" y="64" width="110" height="28" rx="3" stroke="var(--svg-stroke)"/>
+        <line x1="24" y1="74" x2="88" y2="74" stroke="var(--svg-muted)"/>
+        <rect x="98" y="70" width="20" height="8" rx="2" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.6"/>
+
+        <line x1="134" y1="56" x2="152" y2="56" stroke="var(--svg-accent)" stroke-dasharray="2 2"/>
+        <line x1="256" y1="56" x2="274" y2="56" stroke="var(--svg-accent)" stroke-dasharray="2 2"/>
+
+        <rect x="152" y="18" width="104" height="76" rx="6" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <path d="M166 64 L173 48 C176 42 183 40 192 40 L216 40 C224 40 230 43 234 49 L242 64 Z" fill="var(--svg-card)" stroke="var(--svg-muted)"/>
+        <circle cx="182" cy="65" r="7" fill="var(--svg-card)" stroke="var(--svg-muted)"/>
+        <circle cx="226" cy="65" r="7" fill="var(--svg-card)" stroke="var(--svg-muted)"/>
+        <circle cx="190" cy="50" r="3.5" fill="var(--svg-accent)"/>
+        <circle cx="212" cy="50" r="3.5" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-width="1.2"/>
+        <line x1="193.5" y1="50" x2="208.5" y2="50" stroke="var(--svg-accent)"/>
+        <text x="174" y="31" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">WERK · DIAGNOSE</text>
+
+        <rect x="274" y="16" width="78" height="84" rx="6" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="282" y="28" fill="var(--text-stone)" font-family="monospace" font-size="6.5">HMI &amp; MOBILE</text>
+        <rect x="282" y="34" width="62" height="26" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.55"/>
+        <path d="M306 47 L311 52 L321 42" stroke="var(--svg-accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="282" y="66" width="28" height="24" rx="3" stroke="var(--svg-stroke)"/>
+        <rect x="316" y="66" width="28" height="24" rx="3" stroke="var(--svg-stroke)"/>
+      </svg>`,
+
+      car: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="18" y="20" width="96" height="76" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="28" y="34" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">E-ROUTE PLANNER</text>
+        <circle cx="32" cy="48" r="3" fill="var(--svg-accent)"/>
+        <line x1="32" y1="51" x2="32" y2="75" stroke="var(--svg-accent)" stroke-dasharray="2 2"/>
+        <circle cx="32" cy="78" r="3" stroke="var(--svg-accent)" stroke-width="1.3"/>
+        <line x1="42" y1="48" x2="98" y2="48" stroke="var(--svg-muted)"/>
+        <rect x="42" y="58" width="54" height="10" rx="2" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.45"/>
+        <line x1="42" y1="78" x2="90" y2="78" stroke="var(--svg-muted)"/>
+
+        <rect x="134" y="6" width="92" height="104" rx="12" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.2"/>
+        <line x1="170" y1="12" x2="190" y2="12" stroke="var(--svg-stroke)" stroke-linecap="round"/>
+        <rect x="142" y="19" width="76" height="48" rx="4" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <path d="M150 60 C162 44, 184 52, 208 26" stroke="var(--svg-accent)" stroke-width="1.5" fill="none"/>
+        <circle cx="180" cy="44" r="6" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <path d="M180 41 L178.5 44.5 H181 L179.5 47.5" stroke="var(--svg-accent)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="208" cy="26" r="3" fill="var(--svg-accent)"/>
+        <rect x="142" y="72" width="76" height="30" rx="4" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="148" y="82" fill="var(--text-ink)" font-family="monospace" font-size="6.5" font-weight="600">SoC 82%</text>
+        <text x="190" y="82" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">340km</text>
+        <rect x="148" y="87" width="64" height="7" rx="2" stroke="var(--svg-stroke)"/>
+        <rect x="150" y="89" width="50" height="3" rx="1" fill="var(--svg-accent)"/>
+
+        <rect x="246" y="20" width="96" height="76" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="256" y="34" fill="var(--text-stone)" font-family="monospace" font-size="6.5">VEHICLE SYNC</text>
+        <rect x="256" y="42" width="34" height="22" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <rect x="296" y="42" width="36" height="22" rx="3" stroke="var(--svg-stroke)"/>
+        <line x1="256" y1="76" x2="326" y2="76" stroke="var(--svg-muted)"/>
+        <line x1="256" y1="84" x2="306" y2="84" stroke="var(--svg-accent)" stroke-opacity="0.6"/>
+      </svg>`,
+
+      quiz: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="22" y="18" width="96" height="80" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="32" y="31" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">LEVEL MAP</text>
+        <circle cx="44" cy="48" r="6" fill="var(--svg-accent)"/>
+        <text x="42" y="50.5" fill="var(--svg-on-accent)" font-family="monospace" font-size="6.5">1</text>
+        <line x1="50" y1="48" x2="72" y2="48" stroke="var(--svg-accent)"/>
+        <circle cx="78" cy="48" r="6" fill="var(--svg-accent)"/>
+        <text x="76" y="50.5" fill="var(--svg-on-accent)" font-family="monospace" font-size="6.5">2</text>
+        <line x1="78" y1="54" x2="78" y2="68" stroke="var(--svg-accent)" stroke-dasharray="2 2"/>
+        <circle cx="78" cy="74" r="6" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-width="1.2"/>
+        <text x="76" y="76.5" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">3</text>
+        <line x1="72" y1="74" x2="50" y2="74" stroke="var(--svg-stroke)"/>
+        <circle cx="44" cy="74" r="6" stroke="var(--svg-stroke)"/>
+
+        <rect x="134" y="6" width="92" height="104" rx="12" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.2"/>
+        <text x="144" y="20" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">FINANZ QUIZ · GEN Z</text>
+        <rect x="142" y="25" width="76" height="4" rx="2" stroke="var(--svg-stroke)"/>
+        <rect x="143" y="26" width="52" height="2" rx="1" fill="var(--svg-accent)"/>
+        <rect x="142" y="34" width="76" height="22" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <line x1="148" y1="42" x2="208" y2="42" stroke="var(--svg-muted)"/>
+        <line x1="148" y1="49" x2="192" y2="49" stroke="var(--svg-stroke)"/>
+        <rect x="142" y="61" width="76" height="12" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <circle cx="150" cy="67" r="2.5" fill="var(--svg-accent)"/>
+        <line x1="157" y1="67" x2="204" y2="67" stroke="var(--svg-accent)"/>
+        <rect x="142" y="77" width="76" height="12" rx="3" stroke="var(--svg-stroke)"/>
+        <circle cx="150" cy="83" r="2.5" stroke="var(--svg-muted)"/>
+        <line x1="157" y1="83" x2="196" y2="83" stroke="var(--svg-muted)"/>
+        <rect x="142" y="93" width="76" height="10" rx="2.5" fill="var(--svg-accent)"/>
+
+        <rect x="242" y="18" width="96" height="80" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="252" y="31" fill="var(--text-stone)" font-family="monospace" font-size="6.5">GAMIFICATION</text>
+        <rect x="252" y="39" width="76" height="18" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <text x="260" y="50" fill="var(--svg-accent)" font-family="monospace" font-size="7" font-weight="600">+250 XP STREAK</text>
+        <line x1="252" y1="68" x2="320" y2="68" stroke="var(--svg-muted)"/>
+        <line x1="252" y1="77" x2="304" y2="77" stroke="var(--svg-stroke)"/>
+        <line x1="252" y1="86" x2="314" y2="86" stroke="var(--svg-accent)" stroke-opacity="0.6"/>
+      </svg>`,
+
+      print: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="14" y="14" width="114" height="88" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="24" y="28" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">OEM IP LICENSES</text>
+        <rect x="24" y="36" width="94" height="16" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <circle cx="33" cy="44" r="3" fill="var(--svg-accent)"/>
+        <line x1="41" y1="44" x2="96" y2="44" stroke="var(--svg-accent)"/>
+        <rect x="24" y="57" width="94" height="16" rx="3" stroke="var(--svg-stroke)"/>
+        <circle cx="33" cy="65" r="3" stroke="var(--svg-muted)"/>
+        <line x1="41" y1="65" x2="88" y2="65" stroke="var(--svg-muted)"/>
+        <rect x="24" y="78" width="94" height="16" rx="3" stroke="var(--svg-stroke)"/>
+        <circle cx="33" cy="86" r="3" stroke="var(--svg-muted)"/>
+        <line x1="41" y1="86" x2="92" y2="86" stroke="var(--svg-muted)"/>
+
+        <path d="M128 58 H152" stroke="var(--svg-accent)" stroke-width="1.3" stroke-dasharray="2 2"/>
+        <circle cx="176" cy="58" r="22" fill="var(--svg-card)" stroke="var(--svg-accent)"/>
+        <rect x="169" y="56" width="14" height="11" rx="2" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <path d="M172 56 V52 A4 4 0 0 1 180 52 V56" stroke="var(--svg-accent)" stroke-width="1.2"/>
+        <text x="155" y="92" fill="var(--svg-accent)" font-family="monospace" font-size="6">IP PROTECTED</text>
+        <path d="M198 58 H222" stroke="var(--svg-accent)" stroke-width="1.3" stroke-dasharray="2 2"/>
+
+        <rect x="222" y="14" width="124" height="88" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="232" y="28" fill="var(--text-stone)" font-family="monospace" font-size="6.5">GLOBAL PRINT &amp; QA</text>
+        <rect x="232" y="36" width="104" height="32" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <polygon points="284,42 298,49 298,61 284,67 270,61 270,49" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <line x1="284" y1="42" x2="284" y2="67" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <rect x="232" y="74" width="104" height="20" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <path d="M242 84 L246 88 L253 81" stroke="var(--svg-accent)" stroke-width="1.3" stroke-linecap="round"/>
+        <text x="260" y="86.5" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">QA CHECK PASSED</text>
+      </svg>`,
+
+      report: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="12" y="10" width="336" height="96" rx="6" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <line x1="12" y1="22" x2="348" y2="22" stroke="var(--svg-stroke)"/>
+        <circle cx="22" cy="16" r="2" fill="var(--svg-accent)"/>
+        <circle cx="29" cy="16" r="2" fill="var(--svg-muted)"/>
+        <circle cx="36" cy="16" r="2" fill="var(--svg-muted)"/>
+
+        <text x="24" y="34" fill="var(--text-stone)" font-family="monospace" font-size="6.5">FRAGEBOGEN · 4/4</text>
+        <rect x="24" y="39" width="136" height="5" rx="2.5" stroke="var(--svg-stroke)"/>
+        <rect x="25" y="40" width="112" height="3" rx="1.5" fill="var(--svg-accent)"/>
+
+        <rect x="24" y="50" width="136" height="13" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <circle cx="33" cy="56.5" r="3" fill="var(--svg-accent)"/>
+        <line x1="42" y1="56.5" x2="132" y2="56.5" stroke="var(--svg-muted)"/>
+
+        <rect x="24" y="67" width="136" height="13" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <circle cx="33" cy="73.5" r="3" fill="var(--svg-accent)"/>
+        <line x1="42" y1="73.5" x2="122" y2="73.5" stroke="var(--svg-muted)"/>
+
+        <rect x="24" y="84" width="136" height="13" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <circle cx="33" cy="90.5" r="3" stroke="var(--svg-accent)" stroke-width="1.3"/>
+        <line x1="42" y1="90.5" x2="142" y2="90.5" stroke="var(--svg-accent)"/>
+
+        <line x1="176" y1="28" x2="176" y2="98" stroke="var(--svg-stroke)"/>
+
+        <text x="190" y="34" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">REIFEGRAD-REPORT</text>
+        <polygon points="224,42 248,58 238,86 210,86 200,58" stroke="var(--svg-stroke)" fill="none"/>
+        <polygon points="224,47 242,60 234,81 215,79 207,60" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-width="1.2"/>
+        <line x1="262" y1="50" x2="332" y2="50" stroke="var(--svg-accent)" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="262" y1="62" x2="316" y2="62" stroke="var(--svg-accent)" stroke-opacity="0.65" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="262" y1="74" x2="326" y2="74" stroke="var(--svg-accent)" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="262" y="83" width="66" height="11" rx="2.5" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <text x="271" y="90.5" fill="var(--svg-accent)" font-family="monospace" font-size="5.5">MASSNAHMEN</text>
+      </svg>`,
+
+      bank: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="56" y="8" width="248" height="100" rx="10" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.2"/>
+        <circle cx="64" cy="58" r="2" fill="var(--svg-muted)"/>
+
+        <text x="78" y="23" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">iOS NATIVE ONBOARDING</text>
+        <circle cx="222" cy="21" r="4" fill="var(--svg-accent)"/>
+        <line x1="226" y1="21" x2="244" y2="21" stroke="var(--svg-accent)"/>
+        <circle cx="248" cy="21" r="4" fill="var(--svg-accent)"/>
+        <line x1="252" y1="21" x2="270" y2="21" stroke="var(--svg-stroke)"/>
+        <circle cx="274" cy="21" r="4" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-width="1.2"/>
+
+        <rect x="78" y="32" width="102" height="66" rx="5" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <text x="86" y="44" fill="var(--text-stone)" font-family="monospace" font-size="6">REGULATORIK &amp; KYC</text>
+        <rect x="86" y="51" width="8" height="8" rx="1.5" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <path d="M88 55 L89.5 56.5 L92.5 53.5" stroke="var(--svg-accent)" stroke-width="1.1"/>
+        <line x1="99" y1="55" x2="166" y2="55" stroke="var(--svg-muted)"/>
+
+        <rect x="86" y="65" width="8" height="8" rx="1.5" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <path d="M88 69 L89.5 70.5 L92.5 67.5" stroke="var(--svg-accent)" stroke-width="1.1"/>
+        <line x1="99" y1="69" x2="158" y2="69" stroke="var(--svg-muted)"/>
+
+        <rect x="86" y="79" width="8" height="8" rx="1.5" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)"/>
+        <path d="M88 83 L89.5 84.5 L92.5 81.5" stroke="var(--svg-accent)" stroke-width="1.1"/>
+        <line x1="99" y1="83" x2="162" y2="83" stroke="var(--svg-muted)"/>
+
+        <rect x="190" y="32" width="98" height="66" rx="5" fill="var(--svg-card)" stroke="var(--svg-accent)" stroke-opacity="0.5"/>
+        <text x="198" y="44" fill="var(--svg-accent)" font-family="monospace" font-size="6">DIGITALE SIGNATUR</text>
+        <rect x="198" y="49" width="82" height="28" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)" stroke-dasharray="2 2"/>
+        <path d="M206 67 C214 55, 220 71, 228 61 C234 55, 240 68, 252 60 C258 57, 264 64, 270 62" stroke="var(--svg-accent)" stroke-width="1.3" stroke-linecap="round"/>
+        <rect x="198" y="82" width="82" height="10" rx="2.5" fill="var(--svg-accent)"/>
+        <text x="219" y="89" fill="var(--svg-on-accent)" font-family="monospace" font-size="5.5">ABSCHLIESSEN</text>
+      </svg>`,
+
+      telematic: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="34" y="8" width="92" height="100" rx="11" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.2"/>
+        <circle cx="80" cy="34" r="15" stroke="var(--svg-stroke)" stroke-width="2.5"/>
+        <path d="M80 19 A15 15 0 1 1 66 39" stroke="var(--svg-accent)" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="73" y="36.5" fill="var(--svg-accent)" font-family="monospace" font-size="7.5" font-weight="600">94</text>
+        <rect x="44" y="55" width="72" height="44" rx="4" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <path d="M52 88 C62 72, 74 84, 86 68 C94 60, 100 66, 108 62" stroke="var(--svg-accent)" stroke-width="1.4" fill="none"/>
+        <circle cx="52" cy="88" r="2.5" fill="var(--svg-accent)"/>
+        <circle cx="108" cy="62" r="2.5" stroke="var(--svg-accent)" fill="var(--svg-card)"/>
+
+        <rect x="148" y="14" width="178" height="88" rx="6" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="160" y="28" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">ADMIN CENTER · COMMUNITY</text>
+
+        <rect x="160" y="35" width="154" height="16" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.55"/>
+        <text x="167" y="45.5" fill="var(--svg-accent)" font-family="monospace" font-size="6.5" font-weight="600">#1</text>
+        <line x1="184" y1="43" x2="256" y2="43" stroke="var(--svg-accent)" stroke-width="1.3"/>
+        <text x="282" y="45.5" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">980 PT</text>
+
+        <rect x="160" y="56" width="154" height="16" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <text x="167" y="66.5" fill="var(--text-stone)" font-family="monospace" font-size="6.5">#2</text>
+        <line x1="184" y1="64" x2="246" y2="64" stroke="var(--svg-muted)"/>
+        <text x="282" y="66.5" fill="var(--text-stone)" font-family="monospace" font-size="6.5">915 PT</text>
+
+        <rect x="160" y="77" width="154" height="16" rx="3" fill="var(--svg-subtle)" stroke="var(--svg-stroke)"/>
+        <text x="167" y="87.5" fill="var(--text-stone)" font-family="monospace" font-size="6.5">#3</text>
+        <line x1="184" y1="85" x2="238" y2="85" stroke="var(--svg-muted)"/>
+        <text x="282" y="87.5" fill="var(--text-stone)" font-family="monospace" font-size="6.5">890 PT</text>
+      </svg>`,
+
+      mobility: `<svg viewBox="0 0 360 116" class="w-full h-28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="20" y="18" width="96" height="80" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="30" y="31" fill="var(--text-stone)" font-family="monospace" font-size="6.5">MULTIMODAL</text>
+        <rect x="30" y="38" width="76" height="15" rx="3" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-opacity="0.6"/>
+        <circle cx="39" cy="45.5" r="3" fill="var(--svg-accent)"/>
+        <text x="47" y="48" fill="var(--svg-accent)" font-family="monospace" font-size="6">SHARING / BIKE</text>
+
+        <rect x="30" y="57" width="76" height="15" rx="3" stroke="var(--svg-stroke)"/>
+        <circle cx="39" cy="64.5" r="3" stroke="var(--svg-muted)"/>
+        <text x="47" y="67" fill="var(--text-stone)" font-family="monospace" font-size="6">ÖPNV TICKET</text>
+
+        <rect x="30" y="76" width="76" height="15" rx="3" stroke="var(--svg-stroke)"/>
+        <circle cx="39" cy="83.5" r="3" stroke="var(--svg-muted)"/>
+        <text x="47" y="86" fill="var(--text-stone)" font-family="monospace" font-size="6">SHUTTLE</text>
+
+        <rect x="134" y="6" width="92" height="104" rx="12" fill="var(--svg-card)" stroke="var(--svg-muted)" stroke-width="1.2"/>
+        <text x="144" y="20" fill="var(--text-ink)" font-family="monospace" font-size="6" font-weight="600">MOBILITY WALLET</text>
+        <rect x="142" y="26" width="76" height="34" rx="4" fill="var(--svg-accent-fill)" stroke="var(--svg-accent)" stroke-dasharray="3 2"/>
+        <circle cx="142" cy="43" r="3" fill="var(--svg-card)" stroke="var(--svg-accent)"/>
+        <circle cx="218" cy="43" r="3" fill="var(--svg-card)" stroke="var(--svg-accent)"/>
+        <text x="150" y="39" fill="var(--svg-accent)" font-family="monospace" font-size="6">GUTSCHEIN-KONTINGENT</text>
+        <text x="150" y="51" fill="var(--svg-accent)" font-family="monospace" font-size="8" font-weight="600">25,00 € FREI</text>
+        <line x1="144" y1="69" x2="216" y2="69" stroke="var(--svg-muted)"/>
+        <line x1="144" y1="77" x2="196" y2="77" stroke="var(--svg-stroke)"/>
+        <rect x="142" y="86" width="76" height="14" rx="3.5" fill="var(--svg-accent)"/>
+        <text x="156" y="95.5" fill="var(--svg-on-accent)" font-family="monospace" font-size="6">JETZT BUCHEN</text>
+
+        <rect x="244" y="18" width="96" height="80" rx="5" fill="var(--svg-card)" stroke="var(--svg-stroke)"/>
+        <text x="254" y="31" fill="var(--svg-accent)" font-family="monospace" font-size="6.5">BOOKING FLOW</text>
+        <circle cx="260" cy="47" r="3" fill="var(--svg-accent)"/>
+        <text x="268" y="49" fill="var(--text-ink)" font-family="monospace" font-size="6">ANFRAGE</text>
+        <line x1="260" y1="50" x2="260" y2="62" stroke="var(--svg-accent)"/>
+        <circle cx="260" cy="65" r="3" fill="var(--svg-accent)"/>
+        <text x="268" y="67" fill="var(--text-ink)" font-family="monospace" font-size="6">VOUCHER</text>
+        <line x1="260" y1="68" x2="260" y2="80" stroke="var(--svg-accent)"/>
+        <circle cx="260" cy="83" r="3" stroke="var(--svg-accent)" stroke-width="1.3"/>
+        <text x="268" y="85" fill="var(--svg-accent)" font-family="monospace" font-size="6">CHECKOUT</text>
+      </svg>`
+    };
+
+    const projectsData = [
+      {
+        title: 'Developer and Resource Management Platform',
+        role: 'Lead UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['platforms'],
+        wireframe: wf.idp,
+        summary: 'Konzeption und Weiterentwicklung einer Internal Developer Platform mit Self-Service-Funktionen für Cloud-Ressourcen, Lizenzen und Tool-Integrationen sowie Echtzeit-Dashboard und Alerts.',
+        description: 'Konzeption und Weiterentwicklung einer Internal Developer Platform mit Self-Service-Funktionen für Cloud-Ressourcen, Lizenzen und Tool-Integrationen – zur vollständigen Automatisierung von Onboarding und Ownership-Management ohne manuelle Touchpoints oder Tickets. Ein Echtzeit-Dashboard und gezielte Alerts zu Security Findings, Cost Anomalies, License Utilization und Team Composition sichern Transparenz und schnelle, datenbasierte Entscheidungen.',
+        tasks: [
+          'Anforderungsanalyse & -konzeption der Kernfeatures für automatisierte Workflows (Contractor Onboarding – License Management – AWS Account Provisioning)',
+          'Nutzerzentrierte Gestaltung eines Ownership-Modells mit klarer Verantwortlichkeitszuweisung für alle vorhandenen Ressourcen',
+          'Konzeption und Design eines Real-time Dashboards zur datenbasierten Entscheidungsfindung (Tool Costs, License Utilization – Team Staffing – Security)',
+          'Konzeption und Design eines Benachrichtigungssystems zur Weiterleitung von Security Findings und Cost Anomalies an verantwortliche Personen',
+          'Erstellung nutzerzentrierter UI Designs mit Fokus auf Transparenz, Nachvollziehbarkeit und Ownership-Visualisierung',
+          'Entwicklung eines Design Systems mit Storybook-Schnittstelle',
+          'AI-Driven Prototyping und User-centered AI-Driven Usability Engineering mit Figma Agents und Figma MCP'
+        ]
+      },
+      {
+        title: 'Remote Cloud Testing',
+        role: 'Senior UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['platforms', 'automotive'],
+        wireframe: wf.cloud,
+        summary: 'Weiterentwicklung der bestehenden Cloud Testing Plattform zu einem produktiven MVP für die fahrzeugindividuelle Inbetriebnahme und Fahrzeugdiagnose im Werk.',
+        description: 'Weiterentwicklung der bestehenden Cloud Testing Plattform zu einem produktiven MVP im Rahmen der vorgegebenen Zielarchitektur für die fahrzeugindividuelle Inbetriebnahme und Fahrzeugdiagnose im Werk.',
+        tasks: [
+          'Aufbau eines plattformübergreifenden Design Systems für verschiedene Zielgruppen und Web- sowie Mobile-Anwendungen im Werk',
+          'Moderation von Design Thinking Workshops mit relevanten Stakeholdern und Usern',
+          'Erstellung eines Corporate Styleguides entsprechend Accessibility Guidelines',
+          'Anforderungsanalyse & -konzeption der Kernfeatures unterschiedlicher Anwendungen sowohl für Web, Mobile als auch für Maschinen-HMIs im Werk',
+          'Erstellung nutzerzentrierter UI Designs und einer Informations-Architektur zur Übersicht aller Anwendungen in der Systemlandschaft',
+          'Erstellung von Plattform- und HMI-Konzepten inklusive neuer Services',
+          'Planung sowie Begleitung und Auswertung umfangreicher User Interviews (qualitativ)'
+        ]
+      },
+      {
+        title: 'Connected Vehicle App',
+        role: 'Lead UX Designerin',
+        company: 'exxeta AG',
+        categories: ['automotive'],
+        wireframe: wf.car,
+        summary: 'Nutzerzentrierte Konzeption und Weiterentwicklung einer (E-)Mobility App für Ladevorgänge, Routenplanung und Fahrzeugvernetzung.',
+        description: 'Verantwortung für die nutzerzentrierte Konzeption und Weiterentwicklung einer (E-)Mobility App zur Unterstützung von Ladevorgängen, Routenplanung und Fahrzeugvernetzung, einschließlich Steuerung eines interdisziplinären Teams aus UX und UI Designern, Durchführung von Nutzeranalysen sowie Sicherstellung einer markenkonsistenten und intuitiven User Experience im digitalen Ökosystem eines deutschen Automobilherstellers.',
+        tasks: [
+          'Anforderungsanalyse sowie Feature-Konzeption unter Anwendung von nutzerzentriertem (AI-Driven) Usability Engineering zur ganzheitlichen Erstellung und Optimierung der Kernfeatures und strategischen Planung der Feature-Umsetzung',
+          'Koordination bedienkonzeptrelevanter Features mit Stakeholdern (Baureihenverantwortliche) zur nutzerzentrierten Entwicklung der App',
+          'Begleitung und Auswertung umfangreicher Userinterviews und Tests',
+          'Erstellung von Wireframe und Design Prototypen (Figma, Figma Agents und Figma MCP) zur Durchführung von marktübergreifenden Usability Studien',
+          'Vorstellung und Treiben aktueller und zukünftiger bedienrelevanter Konzepte vor kundeninternen Stakeholdern sowie Gremien und Steering Committees',
+          'Einsatz KI-basierter Tools (Figma Agents, Figma MCP) zur iterativen und schnellen Erstellung von Prototypen',
+          'Validierung von Design-Hypothesen und Entscheidungsfindung für bedienkonzeptrelevante Fragestellungen anhand von Early-Stage Usability Tests',
+          'User-centered AI-Driven Usability Engineering',
+          'Erarbeitung von User Flows mithilfe zugrundeliegenden technischen Spezifikationen der Fahrzeuge'
+        ]
+      },
+      {
+        title: 'Prototyping Lab',
+        role: 'Projektleiterin, SM, UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['digital'],
+        wireframe: wf.quiz,
+        summary: 'Prototypische Entwicklung eines Serious Finanz-Games als level-basiertes Finanz-Quiz zur spielerischen Vermittlung von Finanzwissen für die GenZ.',
+        description: 'Prototypische Entwicklung eines Serious Finanz-Games im Rahmen des Innovationsprozesses des Kunden. Der Kern des Konzepts ist ein Finanz Quiz, das als innovativer Ansprachekanal für die GenZ, durch spielerische Vermittlung von Finanzwissen, als level-basierte Anwendung fungieren soll.',
+        tasks: [
+          'Workshop Begleitung und Durchführung der Lean Process Methoden',
+          'Konzeption und Design eines nutzerzentrierten Gamification-Approaches zur Steigerung der Motivation der Zielgruppe',
+          'Erstellung und Anpassung mehrerer nutzerzentrierter UI Designs auf Basis der zuvor erstellten Hypothesen (iterativer Prozess durch Hypothesenvalidierung)',
+          'User Flow Diagramm & User Story Mapping',
+          'Coaching der Kunden POs hinsichtlich agiler Softwareentwicklung',
+          'Business Case Modelling',
+          'Planung sowie Begleitung sowie Auswertung von Userinterviews und Usability Tests (Instagram & TikTok) mithilfe erstellter Prototypen',
+          'Begleitung der technischen Umsetzung durch UI/UX Design Expertise als Schnittstelle zum Fachbereich'
+        ]
+      },
+      {
+        title: 'Digitales Inventarsystem zum ortsunabhängigen Drucken',
+        role: 'UI/UX Designerin',
+        company: 'generic.de',
+        categories: ['platforms', 'digital'],
+        wireframe: wf.print,
+        summary: 'Entwicklung eines Systems zur sicheren Übertragung von geistigem Eigentum an globale Standorte mit Qualitätssicherungsprüfungen und kontrollierter Verteilung.',
+        description: 'Entwicklung eines Systems zur sicheren Übertragung von geistigem Eigentum an globale Standorte mit integrierten Funktionen für Qualitätssicherungsprüfungen und einer kontrollierten Verteilung. Durch eine nahtlose Anbindung von OEM-Teilen an die digitale Lieferkette wird eine sichere und profitable Verteilung weltweit ermöglicht.',
+        tasks: [
+          'Business Case & Business Process Modelling',
+          'BPMN Chart Erstellung zur Optimierung der Supply Chain',
+          'Market Research zur IP Protection der Print Files',
+          'Process Modelling zur IP Protection',
+          'Nutzerzentrierte Konzeption und UI Design des OEM Facing Systems zur Verwaltung der Lizenzen der OEM Print Files',
+          'Anforderungsanalyse & -konzeption der Kernfeatures',
+          'KI-gestütztes Usability Engineering',
+          'Moderation von Design Thinking Workshops mit relevanten Stakeholdern und Usern',
+          'Begleitung der technischen Umsetzung durch UI/UX Design Expertise als Schnittstelle zum Fachbereich'
+        ]
+      },
+      {
+        title: 'Digitalisierungscheck',
+        role: 'Lead UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['digital'],
+        wireframe: wf.report,
+        summary: 'Webbasierte Anwendung im Bereich Bildungsbedarfsanalyse zur Auswertung der digitalen Fitness von Unternehmen mittels digitalem Fragebogen und Report.',
+        description: 'Entwicklung einer webbasierten Anwendung im Bereich Bildungsbedarfsanalyse, um die digitale Fitness von Unternehmern in Form eines Reports mithilfe eines digitalen Fragebogens auszuwerten und entsprechende Maßnahmen zu empfehlen.',
+        tasks: [
+          'UX-Konzeption und UI-Design in Turbosprintformaten',
+          'Erstellung von Prototypen zum Testen der Usability',
+          'Planung sowie Begleitung und Auswertung umfangreicher User Interviews (qualitativ)',
+          'Erstellung eines Design Systems im CI/CD des Kunden unter Berücksichtigung der Accessibility Guidelines',
+          'Erstellung nutzerzentrierter User Flow Diagramme',
+          'Begleitung der technischen Umsetzung durch UI/UX Design Expertise als Schnittstelle zum Fachbereich'
+        ]
+      },
+      {
+        title: 'Digitales Onboarding mit einer iOS native App',
+        role: 'Senior UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['digital'],
+        wireframe: wf.bank,
+        summary: 'Digitale Konzeption und Übertragung eines regulatorischen Kunden-Onboarding-Prozesses im Wealth Management in eine native iOS App.',
+        description: 'Die Bank erbringt Wealth-Management-Leistungen für eine spezifische, anspruchsvolle Kundengruppe. Der von dem Kundenbetreuer durchgeführte Kundeneröffnungsprozess ist bisher formular-/papierbasiert. Ziel war es, das Kunden-Onboarding unter Berücksichtigung sämtlicher regulatorischer Anforderungen digital zu konzipieren und in eine native iOS App zu übertragen.',
+        tasks: [
+          'Anforderungsanalyse & -konzeption der Kernfeatures',
+          'Moderation von Design Thinking Workshops mit relevanten Stakeholdern und Usern',
+          'Erstellung von Prototypen zum Testen der Usability',
+          'Planung sowie Begleitung und Auswertung umfangreicher User Interviews (qualitativ)',
+          'Begleitung der technischen Umsetzung durch UI/UX Design Expertise als Schnittstelle zum Fachbereich',
+          'Erstellung nutzerzentrierter UI Designs',
+          'Fachliche Konzeption unter Berücksichtigung internationaler regulatorischer Erfordernisse',
+          'Modellierung des KYC-Prozesses',
+          'UX-Konzeption und UI-Design in Turbosprintformaten'
+        ]
+      },
+      {
+        title: 'App für Telematic Trip Events',
+        role: 'Lead UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['automotive'],
+        wireframe: wf.telematic,
+        summary: 'Neuentwicklung einer gamifizierten native iOS App für Telematic Trip Events inklusive webbasiertem Admin Center zur Bewertung von Autofahrten.',
+        description: 'Neuentwicklung einer gamifizierten native iOS App auf Basis einer Multi-Microservice Architektur für Telematic Trip Events mit einem webbasiertem Admin Center zur Einzel- als auch Gesamtbewertung der Autofahrten innerhalb der Nutzungscommunity.',
+        tasks: [
+          'User Flow Diagramme & User Story Mapping',
+          'Konzeption und Design eines Gamification Services mit Events zur Berechnung von Badges und Levels',
+          'Anforderungsanalyse & -konzeption der Kernfeatures sowohl für Web als auch für Mobile',
+          'Moderation von Design Thinking Workshops mit relevanten Stakeholdern und Usern',
+          'Erstellung nutzerzentrierter UI Designs',
+          'Begleitung der technischen Umsetzung durch UI/UX Design Expertise als Schnittstelle zum Fachbereich'
+        ]
+      },
+      {
+        title: 'Mobility Service App',
+        role: 'UI/UX Designerin',
+        company: 'exxeta AG',
+        categories: ['automotive'],
+        wireframe: wf.mobility,
+        summary: 'Entwicklung einer nativen iOS und Android App zur Mobilitätserweiterung mit verschiedenen Mobility Services und gutscheinbasiertem Kontingent.',
+        description: 'Entwicklung einer native iOS und Android App zur Möglichkeit der Mobilitätserweiterung für User:innen durch die nutzerzentrierte Implementierung verschiedener Mobility Services mit kostenlosem Kontingent auf Gutscheinbasis, als Marketingtool für Märkte von der Buchungsanfrage bis hin zur Bezahlung.',
+        tasks: [
+          'Anforderungsanalyse & -konzeption der Kernfeatures sowohl für Web als auch für Mobile',
+          'Moderation von Design Thinking Workshops mit relevanten Stakeholdern und Usern',
+          'Begleitung der technischen Umsetzung durch UI/UX Design Expertise als Schnittstelle zum Fachbereich',
+          'Erstellung nutzerzentrierter UI Designs',
+          'Weiterentwicklung des Kunden-Design Systems unter Berücksichtigung der Accessibility Guidelines',
+          'Planung sowie Begleitung und Auswertung umfangreicher User Interviews (qualitativ)',
+          'Erstellung von Prototypen zum Testen der Usability'
+        ]
+      }
+    ];
+
+    let filteredProjects = [...projectsData];
+    let activeProjectIndex = 0;
+
+    function renderProjects(filter = 'all') {
+      filteredProjects = filter === 'all' ? [...projectsData] : projectsData.filter(p => p.categories.includes(filter));
+      const grid = document.getElementById('projects-grid');
+      grid.innerHTML = '';
+
+      filteredProjects.forEach((project, idx) => {
+        const card = document.createElement('article');
+        card.className = 'bento-card bento-card-interactive group bg-paper border border-hairline p-6 flex flex-col justify-between cursor-pointer';
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `${project.title} — Details öffnen`);
+
+        card.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+              <span class="text-accent font-medium">${project.role}</span>
+              <span class="text-stone">${project.company}</span>
+            </div>
+            <div class="wireframe-frame rounded-xl bg-[var(--svg-bg)] border border-hairline p-3 overflow-hidden">${project.wireframe}</div>
+            <div>
+              <h3 class="text-lg font-bold text-ink leading-snug group-hover:text-accent transition-colors">${project.title}</h3>
+            </div>
+            <p class="text-sm text-stone leading-relaxed">${project.summary}</p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-hairline flex items-center justify-end">
+            <span class="font-mono text-xs font-medium text-ink group-hover:text-accent transition-colors">Details →</span>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openProjectDrawer(idx));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openProjectDrawer(idx);
+          }
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.filter-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        const filter = chip.getAttribute('data-filter');
+        document.querySelectorAll('.filter-chip').forEach(c => {
+          const active = c === chip;
+          c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          c.className = active
+            ? 'filter-chip px-3.5 py-2 rounded-lg text-xs font-semibold bg-accent text-accent-contrast transition-colors'
+            : 'filter-chip px-3.5 py-2 rounded-lg text-xs font-medium bg-paper border border-hairline text-stone hover:text-ink transition-colors';
+        });
+        renderProjects(filter);
+      });
+    });
+
+    const drawer = document.getElementById('project-drawer');
+    const drawerBackdrop = document.getElementById('drawer-backdrop');
+    const drawerPanel = document.getElementById('drawer-panel');
+    const drawerCloseBtn = document.getElementById('drawer-close');
+    let lastFocusedElement = null;
+
+    function populateDrawer(index) {
+      activeProjectIndex = index;
+      const p = filteredProjects[index];
+      if (!p) return;
+
+      document.getElementById('drawer-company').textContent = p.company;
+      document.getElementById('drawer-role').textContent = p.role;
+      document.getElementById('drawer-title').textContent = p.title;
+      document.getElementById('drawer-illustration').innerHTML = p.wireframe;
+      document.getElementById('drawer-description').textContent = p.description;
+      document.getElementById('drawer-counter').textContent = `${index + 1} / ${filteredProjects.length}`;
+
+      const tasksWrapper = document.getElementById('drawer-tasks-wrapper');
+      const tasksList = document.getElementById('drawer-tasks');
+      if (p.tasks && p.tasks.length > 0) {
+        tasksWrapper.classList.remove('hidden');
+        tasksList.innerHTML = p.tasks.map(t => `<li class="py-3 flex items-start gap-3 text-sm text-ink leading-relaxed"><span class="font-mono text-xs text-accent mt-0.5">•</span><span>${t}</span></li>`).join('');
+      } else {
+        tasksWrapper.classList.add('hidden');
+        tasksList.innerHTML = '';
+      }
+    }
+
+    function openProjectDrawer(index) {
+      lastFocusedElement = document.activeElement;
+      populateDrawer(index);
+      drawer.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      requestAnimationFrame(() => {
+        drawerBackdrop.classList.remove('opacity-0');
+        drawerPanel.classList.remove('translate-x-full');
+        drawerCloseBtn.focus();
+      });
+    }
+
+    function closeProjectDrawer() {
+      drawerBackdrop.classList.add('opacity-0');
+      drawerPanel.classList.add('translate-x-full');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        drawer.classList.add('hidden');
+        if (lastFocusedElement) lastFocusedElement.focus();
+      }, 250);
+    }
+
+    drawerCloseBtn.addEventListener('click', closeProjectDrawer);
+    drawerBackdrop.addEventListener('click', closeProjectDrawer);
+    document.getElementById('drawer-prev').addEventListener('click', () => populateDrawer((activeProjectIndex - 1 + filteredProjects.length) % filteredProjects.length));
+    document.getElementById('drawer-next').addEventListener('click', () => populateDrawer((activeProjectIndex + 1) % filteredProjects.length));
+
+    document.addEventListener('keydown', (e) => {
+      if (drawer.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeProjectDrawer();
+      if (e.key === 'ArrowLeft') populateDrawer((activeProjectIndex - 1 + filteredProjects.length) % filteredProjects.length);
+      if (e.key === 'ArrowRight') populateDrawer((activeProjectIndex + 1) % filteredProjects.length);
+    });
+
+    // Mobile Menu
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    mobileMenuBtn.addEventListener('click', () => {
+      const expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', !expanded ? 'true' : 'false');
+      mobileNav.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => link.addEventListener('click', () => {
+      mobileNav.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Light / Dark Mode Toggle
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    themeToggleBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme-mode', isDark ? 'dark' : 'light');
+    });
+
+    // Interessen-Tooltips (Hover, Tap/Klick auf Mobile & Viewport-Randkorrektur)
+    const interestTags = document.querySelectorAll('.interest-tag');
+
+    function positionInterestTooltip(tag) {
+      const tooltip = tag.querySelector('.interest-tooltip');
+      if (!tooltip) return;
+      tooltip.style.setProperty('--shift-x', '0px');
+      const rect = tooltip.getBoundingClientRect();
+      const margin = 12;
+      let shift = 0;
+      if (rect.left < margin) {
+        shift = margin - rect.left;
+      } else if (rect.right > window.innerWidth - margin) {
+        shift = window.innerWidth - margin - rect.right;
+      }
+      tooltip.style.setProperty('--shift-x', `${shift}px`);
+    }
+
+    function closeAllInterestTooltips(exceptTag = null) {
+      interestTags.forEach(t => {
+        if (t !== exceptTag) {
+          t.removeAttribute('data-open');
+        }
+      });
+    }
+
+    interestTags.forEach(tag => {
+      tag.addEventListener('mouseenter', () => positionInterestTooltip(tag));
+      tag.addEventListener('focus', () => positionInterestTooltip(tag));
+      tag.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = tag.getAttribute('data-open') === 'true';
+        closeAllInterestTooltips(tag);
+        if (isOpen) {
+          tag.removeAttribute('data-open');
+        } else {
+          positionInterestTooltip(tag);
+          tag.setAttribute('data-open', 'true');
+        }
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.interest-tag')) {
+        closeAllInterestTooltips();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      interestTags.forEach(tag => {
+        if (tag.getAttribute('data-open') === 'true') {
+          positionInterestTooltip(tag);
+        }
+      });
+    });
+
+    // Scroll Spy
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${id}`));
+        }
+      });
+    }, { rootMargin: '-25% 0px -60% 0px' });
+    sections.forEach(sec => observer.observe(sec));
+
+    // Copy to Clipboard
+    let toastTimeout;
+    function copyContact(text, buttonEl, toastMessage) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        if (buttonEl) {
+          const orig = buttonEl.textContent;
+          buttonEl.textContent = 'Kopiert ✓';
+          buttonEl.classList.add('text-accent', 'border-accent-border');
+          setTimeout(() => {
+            buttonEl.textContent = orig;
+            buttonEl.classList.remove('text-accent', 'border-accent-border');
+          }, 1800);
+        }
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-message').textContent = toastMessage;
+        toast.classList.remove('opacity-0', 'translate-y-2');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-2'), 2200);
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+
+    renderProjects('all');
+  </script>
+</body>
+</html>
